@@ -1,0 +1,191 @@
+{
+  "full_name": "Urjashee Shaw",
+  "name": "Urjashee",
+  "current_role": "Full Stack Developer",
+  "location": "Guwahati, Assam, India",
+  "email": "urjashee09@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/urjashee-shaw-b51b9653",
+  "github": "https://github.com/Urjashee?tab=repositories",
+  "portfolio": [
+    "https://gist.github.com/Urjashee/11b7f57aaaffee1310386a8c6f32f843",
+    "https://docs.google.com/document/d/1qWqJa1mjxNupL6pMxTxyh5KDQcxx6qjlxLO114ZY2fg/edit?usp=sharing"
+  ],
+  "specialties": [
+    "Full Stack Development",
+    "Project Management",
+    "Cloud and DevOps (AWS, Docker, Kubernetes)",
+    "AI/ML (LangChain, TensorFlow, Pinecone)",
+    "Geospatial Applications (OpenLayers)"
+  ],
+  "years_experience": 12,
+  "education": [
+    {
+      "degree": "M.Tech in Computer Science and Engineering (Network Security)",
+      "institution": "Assam Don Bosco University",
+      "year": "2017",
+      "grade": "8.4 CGPA"
+    },
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Assam Don Bosco University",
+      "year": "2012",
+      "grade": "7.8 CGPA"
+    }
+  ],
+  "work_experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Simpalm",
+      "location": "Remote",
+      "period": "Nov 2021 – Present",
+      "technologies": [
+        "NodeJs",
+        "ExpressJs",
+        "Typescript",
+        "Django",
+        "Laravel",
+        "MySQL",
+        "Postgres",
+        "ReactJs",
+        "Redux",
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ]
+    },
+    {
+      "role": "Managing Director",
+      "company": "Northeast Software Technologies",
+      "location": "Guwahati, Assam",
+      "period": "Nov 2019 – Oct 2021",
+      "technologies": [
+        "Cordova",
+        "Hibernate",
+        "NodeJs",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "VueJs",
+        "OpenLayers"
+      ]
+    },
+    {
+      "role": "Software Developer Consultant",
+      "company": "Amigo Optima Software Solutions",
+      "location": "Guwahati, Assam",
+      "period": "Sep 2018 – Oct 2019",
+      "technologies": [
+        "Cordova",
+        "Hibernate",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "VueJs"
+      ]
+    },
+    {
+      "role": "Project Manager",
+      "company": "Digitalant",
+      "location": "Guwahati, Assam",
+      "period": "Jul 2016 – Jun 2018",
+      "technologies": [
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "Android"
+      ]
+    },
+    {
+      "role": "Lecturer",
+      "company": "Assam Engineering Institute",
+      "location": "Guwahati, Assam",
+      "period": "Aug 2013 – Jul 2015"
+    }
+  ],
+  "skills": {
+    "frameworks_tools": [
+      "ExpressJs",
+      "Laravel",
+      "Django",
+      "Streamlit",
+      "CodeIgniter",
+      "ReactJs",
+      "VueJs",
+      "Flask"
+    ],
+    "languages": [
+      "JavaScript (NodeJs)",
+      "Typescript",
+      "Python",
+      "PHP",
+      "Java"
+    ],
+    "ai_ml": [
+      "Machine Learning",
+      "Pandas",
+      "Numpy",
+      "Tensorflow",
+      "Langchain",
+      "Pinecone",
+      "CromaDB"
+    ],
+    "devops_cloud": [
+      "Docker",
+      "Kubernetes",
+      "AWS (EC2, S3, Lambda, RDS, Glue, Kinesis, DynamoDB, CloudFormation)"
+    ],
+    "version_control": [
+      "Git",
+      "GitHub",
+      "Bitbucket"
+    ]
+  },
+  "projects": [
+    {
+      "name": "ATLAS",
+      "period": "Jan 2025 – Present",
+      "description": "ERP for managing and relocating victims of human trafficking.",
+      "stack": ["Python", "Django", "TypeORM", "ReactJs", "Redux", "AWS", "CI/CD", "Docker"],
+      "url": "https://www.atlasfree.org/"
+    },
+    {
+      "name": "Family Defender",
+      "period": "Sep 2024 – Jun 2025",
+      "description": "Family advisor application for family plans based on surveys.",
+      "stack": ["NodeJs", "ExpressJs", "Typescript", "TypeORM", "AWS", "CI/CD", "Docker"]
+    },
+    {
+      "name": "Rekki",
+      "period": "Mar 2024 – Present",
+      "description": "Recommendation app for media content.",
+      "stack": ["Python", "Django", "TypeORM", "ReactJs", "Redux", "AWS", "CI/CD", "Docker"]
+    },
+    {
+      "name": "Instant Security",
+      "period": "Dec 2023 – Present",
+      "description": "App for short-term security job postings and applications.",
+      "stack": ["NodeJs", "ExpressJs", "Typescript", "ReactJs", "Redux", "TypeORM", "AWS", "CI/CD", "Docker"]
+    },
+    {
+      "name": "School Cloud Software",
+      "period": "Mar 2024 – Sep 2024",
+      "description": "ERP application for school management.",
+      "stack": ["ReactJs", "Redux", "PostgreSQL", "AWS", "CI/CD"]
+    }
+  ],
+  "achievements": [
+    "Published research papers on VOIP, Big Data, and Social Network Forensics",
+    "Qualified GATE examination"
+  ],
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "interests": [
+    "Travel",
+    "Swimming",
+    "Technology",
+    "Sudoku",
+    "Problem Solving"
+  ]
+}
