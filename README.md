@@ -27,4 +27,7 @@ OPENAI_API_KEY=your_openai_api_key
 
 # Project Configuration
 PROJECT_NAME=twin
+
+#Bedrock
+BEDROCK_MODEL_ID
 ```
